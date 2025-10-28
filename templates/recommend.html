@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recommendations</title>
+</head>
+<body style="font-family: -apple-system, BlinkMacSystemFont, sans-serif; background-color: #f5f5f5; text-align:center; padding:50px;">
+    <h1>Recommendations for "{{ movie_name }}"</h1>
+    <ul style="list-style:none; padding:0;">
+        {% for movie in recommendations %}
+            <li style="margin:10px 0; padding:10px; background:white; border-radius:10px; display:inline-block; width:300px;">{{ movie }}</li>
+        {% endfor %}
+    </ul>
+    <br><br>
+    <a href="/" style="color:#007aff; text-decoration:none;">Go Back</a>
+</body>
+</html>
+
+
